@@ -12,8 +12,8 @@ public class demo2 {
                 sum=sum+array[i];
 
             }
-          //  sum=sum+array[i];
-           // System.out.print(sum);
+            //  sum=sum+array[i];
+            // System.out.print(sum);
 
 
         }
