@@ -1,0 +1,16 @@
+package exception_handling;
+
+public class demo9prac {
+    public static void main(String[] args) {
+        try {
+            String str = "a";
+            System.out.println(str.charAt(1));
+            str = null;
+            System.out.println(str.length());
+        } catch (NullPointerException
+                 | ArithmeticException
+                 | StringIndexOutOfBoundsException e) {
+            System.out.println("java 7 multi catch");
+        }
+    }
+}
