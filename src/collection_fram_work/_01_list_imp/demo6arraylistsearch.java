@@ -1,8 +1,7 @@
-package collection_fram_work;
+package collection_fram_work._01_list_imp;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.function.Predicate;
 
 public class demo6arraylistsearch {
     public static void main(String[] args) {

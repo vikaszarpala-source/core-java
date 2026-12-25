@@ -1,9 +1,8 @@
-package collection_fram_work;
+package collection_fram_work._01_list_imp;
 
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import java.util.function.Consumer;
 
 public class demo8arraylistread {
     public static void main(String[] args) {
